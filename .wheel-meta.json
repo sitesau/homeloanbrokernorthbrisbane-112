@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1067,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-112",
+  "project": "mortgage-broker-north-brisbane-cost-guide-eec421111597ce4c0d4d6",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-154",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "mortgage broker north brisbane cost guide",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-north-brisbane-cost-guide-eec421111597ce4c0d4d6/",
+  "tier": "T2",
+  "writeback_nonce": "30cb9e164eeff45c",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/homeloanbrokernorthbrisbane-154/",
+      "anchor": "this mortgage broker north brisbane first home guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
